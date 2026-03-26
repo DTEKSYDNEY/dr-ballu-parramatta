@@ -3,687 +3,196 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Phone Screen & Battery Replacement Parramatta | Dr Mobile Expert</title>
-<meta name="description" content="Walk in today at Harris Park. Screen replacements, battery swaps & parts replaced while you wait. 40,000+ devices serviced. Call 0422 334 577.">
+<title>Screen & Battery Replacement Parramatta | Dr Mobile Expert</title>
+<meta name="description" content="Walk in today at Harris Park. Screen replacements, battery swaps & parts installed while you wait. 40,000+ devices serviced. Call 0422 334 577.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
   :root {
     --black: #0f0f0f;
     --white: #fafaf8;
     --accent: #e8440a;
-    --accent2: #1a3cff;
     --gray: #6b6b6b;
     --light: #f2f1ee;
     --border: #e0ddd8;
     --card-bg: #ffffff;
   }
-
   html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--white); color: var(--black); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
 
-  body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--white);
-    color: var(--black);
-    font-size: 16px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  /* ─── NAV ─── */
+  /* NAV */
   nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 16px 5%;
-    background: var(--white);
-    border-bottom: 1px solid var(--border);
-    position: sticky;
-    top: 0;
-    z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 5%; background: var(--white); border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 100;
   }
-  .nav-logo {
+  .nav-logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 18px; color: var(--black); text-decoration: none; letter-spacing: -0.5px; }
+  .nav-logo span { color: var(--accent); }
+  .nav-phone-wrap { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+  .nav-phone-label { font-size: 11px; color: var(--gray); letter-spacing: 0.3px; }
+  .nav-phone {
     font-family: 'Syne', sans-serif;
     font-weight: 800;
-    font-size: 18px;
-    color: var(--black);
+    font-size: 22px;
+    color: var(--accent);
     text-decoration: none;
     letter-spacing: -0.5px;
+    line-height: 1;
   }
-  .nav-logo span { color: var(--accent); }
-  .nav-cta {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-  }
-  .nav-phone {
-    font-weight: 600;
-    font-size: 15px;
-    color: var(--black);
-    text-decoration: none;
-  }
-  .nav-phone:hover { color: var(--accent); }
-  .btn-primary {
-    background: var(--accent);
-    color: #fff;
-    padding: 10px 22px;
-    border-radius: 6px;
-    font-weight: 600;
-    font-size: 14px;
-    text-decoration: none;
-    letter-spacing: 0.2px;
-    transition: background 0.2s, transform 0.1s;
-    white-space: nowrap;
-  }
-  .btn-primary:hover { background: #c93a08; transform: translateY(-1px); }
-  .btn-secondary {
-    background: var(--black);
-    color: #fff;
-    padding: 14px 28px;
-    border-radius: 6px;
-    font-weight: 600;
-    font-size: 15px;
-    text-decoration: none;
-    transition: background 0.2s, transform 0.1s;
-  }
-  .btn-secondary:hover { background: #2a2a2a; transform: translateY(-1px); }
+  .nav-phone:hover { color: #c93a08; }
 
-  /* ─── HERO ─── */
-  .hero {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0;
-    min-height: 560px;
-    background: var(--black);
-    overflow: hidden;
-  }
-  .hero-left {
-    padding: 64px 5% 64px 8%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 24px;
-  }
+  /* HERO */
+  .hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 560px; background: var(--black); overflow: hidden; }
+  .hero-left { padding: 64px 5% 64px 8%; display: flex; flex-direction: column; justify-content: center; gap: 24px; }
   .hero-tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: rgba(232,68,10,0.15);
-    border: 1px solid rgba(232,68,10,0.3);
-    color: #ff8060;
-    font-size: 12px;
-    font-weight: 600;
-    padding: 6px 12px;
-    border-radius: 100px;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-    width: fit-content;
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(232,68,10,0.15); border: 1px solid rgba(232,68,10,0.3);
+    color: #ff8060; font-size: 12px; font-weight: 600; padding: 6px 12px;
+    border-radius: 100px; letter-spacing: 0.5px; text-transform: uppercase; width: fit-content;
   }
-  .hero-tag::before {
-    content: '';
-    width: 6px;
-    height: 6px;
-    background: var(--accent);
-    border-radius: 50%;
-    animation: pulse 2s infinite;
-  }
-  @keyframes pulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.6; transform: scale(1.3); }
-  }
-  .hero h1 {
-    font-family: 'Syne', sans-serif;
-    font-size: clamp(32px, 4.5vw, 54px);
-    font-weight: 800;
-    color: var(--white);
-    line-height: 1.08;
-    letter-spacing: -1px;
-  }
-  .hero h1 em {
-    font-style: normal;
-    color: var(--accent);
-  }
-  .hero-sub {
-    font-size: 17px;
-    color: #b0ada8;
-    max-width: 420px;
-    line-height: 1.6;
-  }
-  .hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    align-items: center;
-  }
-  .hero-actions .btn-secondary { font-size: 14px; padding: 12px 24px; }
-  .hero-trust {
-    display: flex;
-    gap: 24px;
-    flex-wrap: wrap;
-  }
-  .trust-item {
-    display: flex;
-    flex-direction: column;
-  }
-  .trust-num {
-    font-family: 'Syne', sans-serif;
-    font-size: 26px;
-    font-weight: 800;
-    color: var(--white);
-  }
-  .trust-label {
-    font-size: 12px;
-    color: #7a7774;
-  }
+  .hero-tag::before { content: ''; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.6;transform:scale(1.3)} }
+  .hero h1 { font-family: 'Syne', sans-serif; font-size: clamp(32px,4.5vw,54px); font-weight: 800; color: var(--white); line-height: 1.08; letter-spacing: -1px; }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero-sub { font-size: 17px; color: #b0ada8; max-width: 420px; line-height: 1.6; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn-primary { background: var(--accent); color: #fff; padding: 12px 24px; border-radius: 6px; font-weight: 600; font-size: 14px; text-decoration: none; transition: background .2s, transform .1s; white-space: nowrap; }
+  .btn-primary:hover { background: #c93a08; transform: translateY(-1px); }
+  .btn-secondary { background: var(--black); color: #fff; padding: 12px 24px; border-radius: 6px; font-weight: 600; font-size: 14px; text-decoration: none; border: 1px solid #333; transition: background .2s; }
+  .btn-secondary:hover { background: #1a1a1a; }
+  .hero-trust { display: flex; gap: 24px; flex-wrap: wrap; }
+  .trust-item { display: flex; flex-direction: column; }
+  .trust-num { font-family: 'Syne', sans-serif; font-size: 26px; font-weight: 800; color: var(--white); }
+  .trust-label { font-size: 12px; color: #7a7774; }
 
   .hero-right {
-    background: var(--accent);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 48px 6%;
-    gap: 16px;
-    position: relative;
-    overflow: hidden;
+    background: var(--accent); display: flex; flex-direction: column;
+    justify-content: center; padding: 48px 6%; gap: 16px; position: relative; overflow: hidden;
   }
-  .hero-right::before {
-    content: '';
-    position: absolute;
-    top: -60px;
-    right: -60px;
-    width: 250px;
-    height: 250px;
-    background: rgba(255,255,255,0.08);
-    border-radius: 50%;
-  }
-  .hero-right::after {
-    content: '';
-    position: absolute;
-    bottom: -80px;
-    left: -40px;
-    width: 200px;
-    height: 200px;
-    background: rgba(0,0,0,0.1);
-    border-radius: 50%;
-  }
-  .hero-right h2 {
-    font-family: 'Syne', sans-serif;
-    font-size: 22px;
-    font-weight: 800;
-    color: #fff;
-    position: relative;
-    z-index: 1;
-  }
-  .service-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    position: relative;
-    z-index: 1;
-  }
-  .service-list li {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    background: rgba(255,255,255,0.12);
-    border: 1px solid rgba(255,255,255,0.2);
-    border-radius: 8px;
-    padding: 12px 16px;
-    color: #fff;
-    font-size: 14px;
-    font-weight: 500;
-  }
-  .service-list li::before {
-    content: '✓';
-    width: 22px;
-    height: 22px;
-    background: rgba(255,255,255,0.2);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 12px;
-    font-weight: 700;
-    flex-shrink: 0;
-    line-height: 22px;
-    text-align: center;
-  }
-  .hero-contact {
-    background: rgba(0,0,0,0.2);
-    border-radius: 8px;
-    padding: 14px 16px;
-    position: relative;
-    z-index: 1;
-  }
-  .hero-contact p {
-    font-size: 12px;
-    color: rgba(255,255,255,0.7);
-    margin-bottom: 4px;
-  }
-  .hero-contact a {
-    color: #fff;
-    font-size: 22px;
-    font-weight: 700;
-    font-family: 'Syne', sans-serif;
-    text-decoration: none;
-  }
+  .hero-right::before { content:''; position:absolute; top:-60px; right:-60px; width:250px; height:250px; background:rgba(255,255,255,.08); border-radius:50%; }
+  .hero-right::after { content:''; position:absolute; bottom:-80px; left:-40px; width:200px; height:200px; background:rgba(0,0,0,.1); border-radius:50%; }
+  .hero-right h2 { font-family: 'Syne', sans-serif; font-size: 22px; font-weight: 800; color: #fff; position: relative; z-index: 1; }
+  .service-list { list-style: none; display: flex; flex-direction: column; gap: 10px; position: relative; z-index: 1; }
+  .service-list li { display:flex; align-items:center; gap:12px; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.2); border-radius:8px; padding:12px 16px; color:#fff; font-size:14px; font-weight:500; }
+  .service-list li::before { content:'✓'; width:22px; height:22px; background:rgba(255,255,255,.2); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; flex-shrink:0; line-height:22px; text-align:center; }
+  .hero-contact { background:rgba(0,0,0,.2); border-radius:8px; padding:14px 16px; position:relative; z-index:1; }
+  .hero-contact p { font-size:12px; color:rgba(255,255,255,.7); margin-bottom:4px; }
+  .hero-contact a { color:#fff; font-size:26px; font-weight:800; font-family:'Syne',sans-serif; text-decoration:none; }
 
-  /* ─── SOCIAL PROOF BAR ─── */
-  .proof-bar {
-    background: var(--light);
-    border-bottom: 1px solid var(--border);
-    padding: 14px 5%;
-    display: flex;
-    gap: 32px;
-    align-items: center;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .proof-item {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--black);
-  }
-  .proof-icon {
-    width: 28px;
-    height: 28px;
-    background: var(--black);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 14px;
-    flex-shrink: 0;
-  }
+  /* PROOF BAR */
+  .proof-bar { background:var(--light); border-bottom:1px solid var(--border); padding:14px 5%; display:flex; gap:32px; align-items:center; flex-wrap:wrap; justify-content:center; }
+  .proof-item { display:flex; align-items:center; gap:8px; font-size:13px; font-weight:500; }
+  .proof-icon { width:28px; height:28px; background:var(--black); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:14px; flex-shrink:0; }
 
-  /* ─── SERVICES ─── */
+  /* SECTIONS */
   .section { padding: 72px 8%; }
-  .section-tag {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 10px;
-  }
-  .section-title {
-    font-family: 'Syne', sans-serif;
-    font-size: clamp(26px, 3vw, 38px);
-    font-weight: 800;
-    color: var(--black);
-    letter-spacing: -0.5px;
-    margin-bottom: 8px;
-    line-height: 1.15;
-  }
-  .section-sub {
-    font-size: 16px;
-    color: var(--gray);
-    max-width: 520px;
-    margin-bottom: 40px;
-  }
-  .services-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-    gap: 16px;
-  }
-  .service-card {
-    background: var(--card-bg);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 24px;
-    transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-    cursor: default;
-  }
-  .service-card:hover {
-    border-color: var(--accent);
-    transform: translateY(-3px);
-    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
-  }
-  .service-icon {
-    font-size: 28px;
-    margin-bottom: 12px;
-    display: block;
-  }
-  .service-card h3 {
-    font-family: 'Syne', sans-serif;
-    font-size: 17px;
-    font-weight: 700;
-    margin-bottom: 6px;
-    color: var(--black);
-  }
-  .service-card p {
-    font-size: 14px;
-    color: var(--gray);
-    line-height: 1.5;
-  }
-  .service-card .price-tag {
-    display: inline-block;
-    margin-top: 12px;
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--accent);
-    background: rgba(232,68,10,0.08);
-    padding: 3px 10px;
-    border-radius: 100px;
-  }
+  .section-tag { font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--accent); margin-bottom:10px; }
+  .section-title { font-family:'Syne',sans-serif; font-size:clamp(26px,3vw,38px); font-weight:800; color:var(--black); letter-spacing:-0.5px; margin-bottom:8px; line-height:1.15; }
+  .section-sub { font-size:16px; color:var(--gray); max-width:520px; margin-bottom:40px; }
 
-  /* ─── WHY US ─── */
-  .why-section {
-    background: var(--black);
-    padding: 72px 8%;
-  }
-  .why-section .section-title { color: var(--white); }
-  .why-section .section-sub { color: #7a7774; }
-  .why-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 20px;
-    margin-top: 40px;
-  }
-  .why-card {
-    background: #1a1a1a;
-    border: 1px solid #2d2d2d;
-    border-radius: 12px;
-    padding: 24px;
-  }
-  .why-num {
-    font-family: 'Syne', sans-serif;
-    font-size: 36px;
-    font-weight: 800;
-    color: var(--accent);
-    line-height: 1;
-    margin-bottom: 8px;
-  }
-  .why-card h3 {
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--white);
-    margin-bottom: 6px;
-  }
-  .why-card p {
-    font-size: 13px;
-    color: #6b6b6b;
-    line-height: 1.5;
-  }
+  /* SERVICES — 4+4 grid */
+  .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .service-card { background:var(--card-bg); border:1px solid var(--border); border-radius:12px; padding:22px; transition:border-color .2s,transform .2s,box-shadow .2s; }
+  .service-card:hover { border-color:var(--accent); transform:translateY(-3px); box-shadow:0 8px 32px rgba(0,0,0,.08); }
+  .service-icon { font-size:26px; margin-bottom:10px; display:block; }
+  .service-card h3 { font-family:'Syne',sans-serif; font-size:16px; font-weight:700; margin-bottom:6px; }
+  .service-card p { font-size:13px; color:var(--gray); line-height:1.5; }
+  .price-tag { display:inline-block; margin-top:10px; font-size:12px; font-weight:600; color:var(--accent); background:rgba(232,68,10,.08); padding:3px 10px; border-radius:100px; }
 
-  /* ─── DEVICES ─── */
-  .devices-section { background: var(--light); padding: 72px 8%; }
-  .devices-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-    gap: 12px;
-    margin-top: 40px;
-  }
-  .device-chip {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 16px 18px;
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--black);
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .device-chip span { font-size: 20px; }
+  /* WHY — 2x2 */
+  .why-section { background:var(--black); padding:72px 8%; }
+  .why-section .section-title { color:var(--white); }
+  .why-section .section-sub { color:#7a7774; }
+  .why-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-top:40px; max-width:800px; margin-left:auto; margin-right:auto; }
+  .why-card { background:#1a1a1a; border:1px solid #2d2d2d; border-radius:12px; padding:28px; }
+  .why-num { font-family:'Syne',sans-serif; font-size:38px; font-weight:800; color:var(--accent); line-height:1; margin-bottom:8px; }
+  .why-card h3 { font-size:15px; font-weight:600; color:var(--white); margin-bottom:6px; }
+  .why-card p { font-size:13px; color:#6b6b6b; line-height:1.5; }
 
-  /* ─── REVIEWS ─── */
-  .reviews-section { padding: 72px 8%; }
-  .reviews-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 16px;
-    margin-top: 40px;
-  }
-  .review-card {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 22px;
-  }
-  .stars { color: #f59e0b; font-size: 14px; letter-spacing: 2px; margin-bottom: 10px; }
-  .review-text {
-    font-size: 14px;
-    color: #3a3a3a;
-    line-height: 1.6;
-    font-style: italic;
-    margin-bottom: 14px;
-  }
-  .reviewer {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .reviewer-avatar {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    background: var(--black);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #fff;
-    font-size: 13px;
-    font-weight: 700;
-    flex-shrink: 0;
-  }
-  .reviewer-name { font-size: 13px; font-weight: 600; color: var(--black); }
-  .reviewer-label { font-size: 11px; color: var(--gray); }
+  /* DEVICES */
+  .devices-section { background:var(--light); padding:72px 8%; }
+  .devices-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:12px; margin-top:40px; }
+  .device-chip { background:var(--white); border:1px solid var(--border); border-radius:8px; padding:14px 16px; font-size:14px; font-weight:500; display:flex; align-items:center; gap:10px; }
+  .device-chip span { font-size:18px; }
 
-  /* ─── LOCATION ─── */
-  .location-section {
-    background: var(--black);
-    padding: 72px 8%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 48px;
-    align-items: center;
-  }
-  .location-section .section-title { color: var(--white); }
-  .location-section .section-sub { color: #7a7774; }
-  .location-details {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    margin-top: 32px;
-  }
-  .location-row {
-    display: flex;
-    gap: 14px;
-    align-items: flex-start;
-  }
-  .location-icon {
-    width: 40px;
-    height: 40px;
-    background: rgba(232,68,10,0.15);
-    border: 1px solid rgba(232,68,10,0.3);
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-    flex-shrink: 0;
-  }
-  .location-text strong {
-    display: block;
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--white);
-    margin-bottom: 2px;
-  }
-  .location-text span {
-    font-size: 13px;
-    color: #6b6b6b;
-  }
-  .map-placeholder {
-    background: #1a1a1a;
-    border: 1px solid #2d2d2d;
-    border-radius: 12px;
-    height: 280px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    color: #4a4a4a;
-    font-size: 14px;
-  }
-  .map-placeholder a {
-    background: var(--accent);
-    color: #fff;
-    padding: 10px 22px;
-    border-radius: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    text-decoration: none;
-  }
-  .map-placeholder a:hover { background: #c93a08; }
+  /* REVIEWS CAROUSEL */
+  .reviews-section { padding:72px 8%; overflow:hidden; }
+  .reviews-track-wrap { overflow-x:auto; cursor:grab; -webkit-overflow-scrolling:touch; scrollbar-width:none; margin:0 -8%; padding:0 8%; }
+  .reviews-track-wrap::-webkit-scrollbar { display:none; }
+  .reviews-track { display:flex; gap:16px; width:max-content; padding-bottom:8px; }
+  .review-card { background:var(--white); border:1px solid var(--border); border-radius:12px; padding:22px; width:300px; flex-shrink:0; }
+  .stars { color:#f59e0b; font-size:14px; letter-spacing:2px; margin-bottom:10px; }
+  .review-text { font-size:14px; color:#3a3a3a; line-height:1.6; font-style:italic; margin-bottom:14px; }
+  .reviewer { display:flex; align-items:center; gap:10px; }
+  .reviewer-avatar { width:36px; height:36px; border-radius:50%; background:var(--black); display:flex; align-items:center; justify-content:center; color:#fff; font-size:12px; font-weight:700; flex-shrink:0; }
+  .reviewer-name { font-size:13px; font-weight:600; color:var(--black); }
+  .reviewer-label { font-size:11px; color:var(--gray); }
+  .scroll-hint { font-size:12px; color:var(--gray); margin-top:12px; display:flex; align-items:center; gap:6px; }
 
-  /* ─── FAQ ─── */
-  .faq-section { padding: 72px 8%; background: var(--light); }
-  .faq-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-    margin-top: 40px;
-  }
-  .faq-item {
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 20px 22px;
-  }
-  .faq-item h4 {
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--black);
-    margin-bottom: 8px;
-    line-height: 1.4;
-  }
-  .faq-item p {
-    font-size: 13px;
-    color: var(--gray);
-    line-height: 1.6;
-  }
+  /* LOCATION */
+  .location-section { background:var(--black); padding:72px 8%; display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+  .location-section .section-title { color:var(--white); }
+  .location-section .section-sub { color:#7a7774; }
+  .location-details { display:flex; flex-direction:column; gap:16px; margin-top:32px; }
+  .location-row { display:flex; gap:14px; align-items:flex-start; }
+  .location-icon { width:40px; height:40px; background:rgba(232,68,10,.15); border:1px solid rgba(232,68,10,.3); border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0; }
+  .location-text strong { display:block; font-size:14px; font-weight:600; color:var(--white); margin-bottom:2px; }
+  .location-text span { font-size:13px; color:#6b6b6b; }
+  .map-embed { border-radius:12px; overflow:hidden; height:300px; border:1px solid #2d2d2d; }
+  .map-embed iframe { width:100%; height:100%; border:0; }
 
-  /* ─── CTA FOOTER ─── */
-  .cta-section {
-    background: var(--accent);
-    padding: 64px 8%;
-    text-align: center;
-  }
-  .cta-section h2 {
-    font-family: 'Syne', sans-serif;
-    font-size: clamp(28px, 4vw, 46px);
-    font-weight: 800;
-    color: #fff;
-    letter-spacing: -0.5px;
-    margin-bottom: 12px;
-  }
-  .cta-section p {
-    font-size: 17px;
-    color: rgba(255,255,255,0.75);
-    margin-bottom: 32px;
-  }
-  .cta-buttons {
-    display: flex;
-    gap: 14px;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-  .btn-white {
-    background: #fff;
-    color: var(--accent);
-    padding: 14px 28px;
-    border-radius: 6px;
-    font-weight: 700;
-    font-size: 15px;
-    text-decoration: none;
-    transition: transform 0.15s;
-  }
-  .btn-white:hover { transform: translateY(-2px); }
-  .btn-outline-white {
-    background: transparent;
-    color: #fff;
-    padding: 14px 28px;
-    border-radius: 6px;
-    font-weight: 600;
-    font-size: 15px;
-    text-decoration: none;
-    border: 2px solid rgba(255,255,255,0.5);
-    transition: border-color 0.15s;
-  }
-  .btn-outline-white:hover { border-color: #fff; }
+  /* FAQ */
+  .faq-section { padding:72px 8%; background:var(--light); }
+  .faq-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:40px; }
+  .faq-item { background:var(--white); border:1px solid var(--border); border-radius:10px; padding:20px 22px; }
+  .faq-item h4 { font-size:14px; font-weight:600; color:var(--black); margin-bottom:8px; line-height:1.4; }
+  .faq-item p { font-size:13px; color:var(--gray); line-height:1.6; }
 
-  /* ─── FOOTER ─── */
-  footer {
-    background: #080808;
-    padding: 28px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-  footer p { font-size: 12px; color: #4a4a4a; }
-  footer a { color: #4a4a4a; text-decoration: none; font-size: 12px; }
-  footer a:hover { color: #aaa; }
+  /* CTA */
+  .cta-section { background:var(--accent); padding:64px 8%; text-align:center; }
+  .cta-section h2 { font-family:'Syne',sans-serif; font-size:clamp(28px,4vw,46px); font-weight:800; color:#fff; letter-spacing:-0.5px; margin-bottom:12px; }
+  .cta-section p { font-size:17px; color:rgba(255,255,255,.75); margin-bottom:32px; }
+  .cta-buttons { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  .btn-white { background:#fff; color:var(--accent); padding:14px 28px; border-radius:6px; font-weight:700; font-size:15px; text-decoration:none; transition:transform .15s; }
+  .btn-white:hover { transform:translateY(-2px); }
+  .btn-outline-white { background:transparent; color:#fff; padding:14px 28px; border-radius:6px; font-weight:600; font-size:15px; text-decoration:none; border:2px solid rgba(255,255,255,.5); }
+  .btn-outline-white:hover { border-color:#fff; }
 
-  /* ─── STICKY MOBILE CTA ─── */
-  .sticky-cta {
-    display: none;
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background: var(--black);
-    border-top: 1px solid #2a2a2a;
-    padding: 12px 16px;
-    z-index: 200;
-    gap: 10px;
-    align-items: center;
-  }
-  .sticky-cta a {
-    flex: 1;
-    text-align: center;
-    padding: 13px;
-    border-radius: 6px;
-    font-weight: 600;
-    font-size: 14px;
-    text-decoration: none;
-  }
-  .sticky-call { background: var(--accent); color: #fff; }
-  .sticky-dir  { background: #1e1e1e; color: #fff; border: 1px solid #333; }
+  /* FOOTER */
+  footer { background:#080808; padding:28px 8%; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  footer p { font-size:12px; color:#4a4a4a; }
+  footer a { color:#4a4a4a; text-decoration:none; font-size:12px; }
 
-  /* ─── RESPONSIVE ─── */
-  @media (max-width: 768px) {
-    .hero { grid-template-columns: 1fr; min-height: auto; }
-    .hero-left { padding: 40px 5%; }
-    .hero-right { padding: 32px 5%; }
-    .location-section { grid-template-columns: 1fr; }
-    .faq-grid { grid-template-columns: 1fr; }
-    .section { padding: 48px 5%; }
-    nav .btn-primary { display: none; }
-    .sticky-cta { display: flex; }
-    body { padding-bottom: 72px; }
-  }
+  /* STICKY MOBILE CTA */
+  .sticky-cta { display:none; position:replaceed; bottom:0; left:0; right:0; background:var(--black); border-top:1px solid #2a2a2a; padding:12px 16px; z-index:200; gap:10px; align-items:center; }
+  .sticky-cta a { flex:1; text-align:center; padding:13px; border-radius:6px; font-weight:600; font-size:14px; text-decoration:none; }
+  .sticky-call { background:var(--accent); color:#fff; }
+  .sticky-dir { background:#1e1e1e; color:#fff; border:1px solid #333; }
 
-  /* ─── FADE IN ─── */
-  .fade-in {
-    opacity: 0;
-    transform: translateY(16px);
-    transition: opacity 0.5s ease, transform 0.5s ease;
+  /* FADE IN */
+  .fade-in { opacity:0; transform:translateY(16px); transition:opacity .5s ease,transform .5s ease; }
+  .fade-in.visible { opacity:1; transform:translateY(0); }
+
+  /* RESPONSIVE */
+  @media(max-width:900px) {
+    .services-grid { grid-template-columns:repeat(2,1fr); }
+    .why-grid { grid-template-columns:1fr; max-width:100%; }
   }
-  .fade-in.visible {
-    opacity: 1;
-    transform: translateY(0);
+  @media(max-width:768px) {
+    .hero { grid-template-columns:1fr; min-height:auto; }
+    .hero-left { padding:40px 5%; }
+    .hero-right { padding:32px 5%; }
+    .location-section { grid-template-columns:1fr; }
+    .faq-grid { grid-template-columns:1fr; }
+    .section { padding:48px 5%; }
+    .services-grid { grid-template-columns:1fr 1fr; }
+    .nav-phone { font-size:18px; }
+    .sticky-cta { display:flex; }
+    body { padding-bottom:72px; }
+  }
+  @media(max-width:480px) {
+    .services-grid { grid-template-columns:1fr; }
   }
 </style>
 </head>
@@ -692,9 +201,9 @@
 <!-- NAV -->
 <nav>
   <a href="#" class="nav-logo">Dr <span>Mobile</span> Expert</a>
-  <div class="nav-cta">
-    <a href="tel:0422334577" class="nav-phone">📞 0422 334 577</a>
-    <a href="#contact" class="btn-primary">Get a Quote</a>
+  <div class="nav-phone-wrap">
+    <span class="nav-phone-label">Call us now — open 7 days</span>
+    <a href="tel:0422334577" class="nav-phone">0422 334 577</a>
   </div>
 </nav>
 
@@ -703,24 +212,15 @@
   <div class="hero-left">
     <div class="hero-tag">Walk in today · Harris Park, Parramatta</div>
     <h1>Screen & Battery<br><em>Replaced</em><br>While You Wait</h1>
-    <p class="hero-sub">Parramatta's trusted device specialists. Over 40,000 devices handled since 2001. iPhone, Samsung, iPad, MacBook — all brands, all models.</p>
+    <p class="hero-sub">Parramatta's trusted device parts specialists. Over 40,000 devices handled since 2001. iPhone, Samsung, iPad, MacBook — all brands, all models.</p>
     <div class="hero-actions">
-      <a href="tel:0422334577" class="btn-secondary">📞 Call Now</a>
-      <a href="https://maps.google.com/?q=24+Albion+St+Harris+Park+NSW+2150" target="_blank" class="btn-primary">Get Directions</a>
+      <a href="tel:0422334577" class="btn-primary">📞 Call 0422 334 577</a>
+      <a href="https://maps.google.com/?q=24+Albion+St+Harris+Park+NSW+2150" target="_blank" class="btn-secondary">Get Directions</a>
     </div>
     <div class="hero-trust">
-      <div class="trust-item">
-        <span class="trust-num">40K+</span>
-        <span class="trust-label">Devices serviced</span>
-      </div>
-      <div class="trust-item">
-        <span class="trust-num">24+</span>
-        <span class="trust-label">Years experience</span>
-      </div>
-      <div class="trust-item">
-        <span class="trust-num">Same day</span>
-        <span class="trust-label">Most jobs</span>
-      </div>
+      <div class="trust-item"><span class="trust-num">40K+</span><span class="trust-label">Devices serviced</span></div>
+      <div class="trust-item"><span class="trust-num">24+</span><span class="trust-label">Years experience</span></div>
+      <div class="trust-item"><span class="trust-num">Same day</span><span class="trust-label">Most jobs</span></div>
     </div>
   </div>
   <div class="hero-right">
@@ -734,7 +234,7 @@
       <li>iPad screen &amp; battery</li>
       <li>MacBook &amp; laptop screen replacement</li>
     </ul>
-    <div class="hero-contact" id="contact">
+    <div class="hero-contact">
       <p>Call us now — open 7 days</p>
       <a href="tel:0422334577">0422 334 577</a>
     </div>
@@ -743,107 +243,39 @@
 
 <!-- PROOF BAR -->
 <div class="proof-bar">
-  <div class="proof-item">
-    <div class="proof-icon">⭐</div>
-    <span>4.9★ Google rating · 200+ reviews</span>
-  </div>
-  <div class="proof-item">
-    <div class="proof-icon">📍</div>
-    <span>24 Albion St, Harris Park NSW 2150</span>
-  </div>
-  <div class="proof-item">
-    <div class="proof-icon">🕐</div>
-    <span>Mon–Sun · 9am to 7pm</span>
-  </div>
-  <div class="proof-item">
-    <div class="proof-icon">🛡</div>
-    <span>Warranty on all parts &amp; labour</span>
-  </div>
+  <div class="proof-item"><div class="proof-icon">⭐</div><span>4.9★ Google rating · 200+ reviews</span></div>
+  <div class="proof-item"><div class="proof-icon">📍</div><span>24 Albion St, Harris Park NSW 2150</span></div>
+  <div class="proof-item"><div class="proof-icon">🕐</div><span>Mon–Sun · 9am to 7pm</span></div>
+  <div class="proof-item"><div class="proof-icon">🛡</div><span>Warranty on all parts &amp; labour</span></div>
 </div>
 
-<!-- SERVICES -->
+<!-- SERVICES 4+4 -->
 <section class="section fade-in">
   <p class="section-tag">What we do</p>
   <h2 class="section-title">Parts Replaced,<br>Not Just Patched</h2>
-  <p class="section-sub">Every job uses quality parts. Every job comes with a warranty. Most are done the same day.</p>
+  <p class="section-sub">Every job uses quality parts. Every job comes with a warranty. Most done the same day.</p>
   <div class="services-grid">
-    <div class="service-card">
-      <span class="service-icon">📱</span>
-      <h3>Screen Replacement</h3>
-      <p>Cracked, shattered or unresponsive screen replaced with quality parts. iPhone, Samsung, Oppo, Google Pixel and more.</p>
-      <span class="price-tag">From $69</span>
-    </div>
-    <div class="service-card">
-      <span class="service-icon">🔋</span>
-      <h3>Battery Swap</h3>
-      <p>Phone not holding charge? Battery replaced in under 30 minutes. Restores full battery life — all iPhone and Samsung models.</p>
-      <span class="price-tag">From $59</span>
-    </div>
-    <div class="service-card">
-      <span class="service-icon">🔌</span>
-      <h3>Charging Port Replacement</h3>
-      <p>Not charging or loose connection? Charging port replaced on site. Lightning, USB-C and Micro USB.</p>
-      <span class="price-tag">From $79</span>
-    </div>
-    <div class="service-card">
-      <span class="service-icon">💧</span>
-      <h3>Water Damage Restoration</h3>
-      <p>Dropped in water? Bring it in immediately. We clean, dry and test the board — many devices fully recovered same day.</p>
-      <span class="price-tag">Call for quote</span>
-    </div>
-    <div class="service-card">
-      <span class="service-icon">⬛</span>
-      <h3>Back Glass Replacement</h3>
-      <p>Shattered back panel replaced on all iPhone and Samsung models. Professional finish, same-day on most jobs.</p>
-      <span class="price-tag">From $89</span>
-    </div>
-    <div class="service-card">
-      <span class="service-icon">💻</span>
-      <h3>Laptop &amp; MacBook Screen</h3>
-      <p>Cracked laptop or MacBook screen replaced. All brands — HP, Lenovo, Dell, Acer, ASUS, Apple MacBook Air &amp; Pro.</p>
-      <span class="price-tag">From $149</span>
-    </div>
-    <div class="service-card">
-      <span class="service-icon">📟</span>
-      <h3>iPad Screen &amp; Battery</h3>
-      <p>iPad screen and battery replacement for all iPad generations — Air, Mini, Pro and standard models.</p>
-      <span class="price-tag">From $99</span>
-    </div>
-    <div class="service-card">
-      <span class="service-icon">📦</span>
-      <h3>Buy &amp; Sell Phones</h3>
-      <p>Buy quality refurbished iPhones and Samsung phones. We also buy your old or broken device for cash — same day payment.</p>
-      <span class="price-tag">Walk in anytime</span>
-    </div>
+    <div class="service-card"><span class="service-icon">📱</span><h3>Screen Replacement</h3><p>Cracked or shattered screen replaced with quality parts. iPhone, Samsung, Oppo, Google Pixel and more.</p><span class="price-tag">From $69</span></div>
+    <div class="service-card"><span class="service-icon">🔋</span><h3>Battery Swap</h3><p>Phone not holding charge? Battery replaced in under 30 minutes. All iPhone and Samsung models.</p><span class="price-tag">From $59</span></div>
+    <div class="service-card"><span class="service-icon">🔌</span><h3>Charging Port</h3><p>Not charging or loose connection? Charging port replaced on site. Lightning, USB-C and Micro USB.</p><span class="price-tag">From $79</span></div>
+    <div class="service-card"><span class="service-icon">💧</span><h3>Water Damage</h3><p>Dropped in water? Bring it in immediately. We clean, dry and test — many devices recovered same day.</p><span class="price-tag">Call for quote</span></div>
+    <div class="service-card"><span class="service-icon">⬛</span><h3>Back Glass</h3><p>Shattered back panel replaced on all iPhone and Samsung models. Professional finish, same-day.</p><span class="price-tag">From $89</span></div>
+    <div class="service-card"><span class="service-icon">💻</span><h3>Laptop &amp; MacBook</h3><p>Cracked laptop or MacBook screen replaced. HP, Lenovo, Dell, Acer, ASUS, MacBook Air &amp; Pro.</p><span class="price-tag">From $149</span></div>
+    <div class="service-card"><span class="service-icon">📟</span><h3>iPad Screen &amp; Battery</h3><p>iPad screen and battery replacement for all iPad generations — Air, Mini, Pro and standard models.</p><span class="price-tag">From $99</span></div>
+    <div class="service-card"><span class="service-icon">📦</span><h3>Buy &amp; Sell Phones</h3><p>Buy quality refurbished iPhones and Samsung phones. We also buy your old or broken device for cash.</p><span class="price-tag">Walk in anytime</span></div>
   </div>
 </section>
 
-<!-- WHY US -->
+<!-- WHY US 2x2 -->
 <section class="why-section fade-in">
   <p class="section-tag" style="color:#ff6040">Why locals choose us</p>
-  <h2 class="section-title">Parramatta's Device<br>Specialists Since 2001</h2>
-  <p class="section-sub">Not a national chain. A local specialist who knows the Parramatta community and stands behind every job.</p>
+  <h2 class="section-title" style="text-align:center">Parramatta's Device<br>Specialists Since 2001</h2>
+  <p class="section-sub" style="margin:8px auto 0;text-align:center">Not a national chain. A local parts specialist who knows the community and stands behind every job.</p>
   <div class="why-grid">
-    <div class="why-card">
-      <div class="why-num">30min</div>
-      <h3>Most jobs done in 30 minutes</h3>
-      <p>Screen and battery replacements completed while you wait — no booking needed for most jobs.</p>
-    </div>
-    <div class="why-card">
-      <div class="why-num">OEM</div>
-      <h3>Quality parts only</h3>
-      <p>We use OEM-grade or better parts on every job. No cheap imitations that fail in 3 months.</p>
-    </div>
-    <div class="why-card">
-      <div class="why-num">90day</div>
-      <h3>90-day parts &amp; labour warranty</h3>
-      <p>Every job is backed by a warranty. If it fails, we fix it — no questions asked.</p>
-    </div>
-    <div class="why-card">
-      <div class="why-num">Fair</div>
-      <h3>Upfront pricing, no surprises</h3>
-      <p>We quote before we touch the device. No hidden fees, no inflated labour charges.</p>
-    </div>
+    <div class="why-card"><div class="why-num">30min</div><h3>Most jobs done in 30 minutes</h3><p>Screen and battery replacements completed while you wait — no booking needed for most jobs.</p></div>
+    <div class="why-card"><div class="why-num">OEM</div><h3>Quality parts only</h3><p>We use OEM-grade or better parts on every job. No cheap imitations that fail in 3 months.</p></div>
+    <div class="why-card"><div class="why-num">90day</div><h3>Parts &amp; labour warranty</h3><p>Every job is backed by a warranty. If it fails, we replace it — no questions asked.</p></div>
+    <div class="why-card"><div class="why-num">Fair</div><h3>Upfront pricing, no surprises</h3><p>We quote before we touch the device. No hidden fees, no inflated labour charges.</p></div>
   </div>
 </section>
 
@@ -851,7 +283,7 @@
 <section class="devices-section fade-in">
   <p class="section-tag">Brands we service</p>
   <h2 class="section-title">All Brands. All Models.</h2>
-  <p class="section-sub">If you own it, we can most likely fix it. Here are the brands we handle every day.</p>
+  <p class="section-sub">If you own it, we can most likely replace it.</p>
   <div class="devices-grid">
     <div class="device-chip"><span>📱</span> Apple iPhone</div>
     <div class="device-chip"><span>📱</span> Samsung Galaxy</div>
@@ -868,57 +300,59 @@
   </div>
 </section>
 
-<!-- REVIEWS -->
+<!-- REVIEWS CAROUSEL -->
 <section class="reviews-section fade-in">
   <p class="section-tag">What customers say</p>
   <h2 class="section-title">Real Reviews from<br>Parramatta Locals</h2>
-  <p class="section-sub">4.9 stars on Google. Here's what the community is saying.</p>
-  <div class="reviews-grid">
-    <div class="review-card">
-      <div class="stars">★★★★★</div>
-      <p class="review-text">"The customer service was exceptional. My daughter's MacBook Air screen was cracked and replaced within hours. They went above and beyond — competitively priced too. Highly recommend."</p>
-      <div class="reviewer">
-        <div class="reviewer-avatar">SK</div>
-        <div>
-          <div class="reviewer-name">Sarah K.</div>
-          <div class="reviewer-label">Parramatta · MacBook screen</div>
-        </div>
+  <p class="section-sub">4.9 stars on Google. Hear from the community.</p>
+  <div class="reviews-track-wrap" id="reviewTrack">
+    <div class="reviews-track">
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Amazing! Professional & proficient service. replaced parts on my laptop when others said it couldn't be done. Don't go anywhere else."</p>
+        <div class="reviewer"><div class="reviewer-avatar">RJ</div><div><div class="reviewer-name">Rebecca Jackson</div><div class="reviewer-label">Google Review · laptop screen replacement</div></div></div>
       </div>
-    </div>
-    <div class="review-card">
-      <div class="stars">★★★★★</div>
-      <p class="review-text">"Best experience I've ever had at a phone shop. Workers are exceptionally helpful and knowledgeable. Took my MacBook in for a screen — picked it up next day. Very good price too!"</p>
-      <div class="reviewer">
-        <div class="reviewer-avatar">MR</div>
-        <div>
-          <div class="reviewer-name">Michael R.</div>
-          <div class="reviewer-label">Harris Park · MacBook repair</div>
-        </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Highly recommended! The best mobile expert I've ever visited. Very professional, honest, and knowledgeable. Diagnosed my phone issue quickly and replaced the parts at a reasonable price."</p>
+        <div class="reviewer"><div class="reviewer-avatar">DI</div><div><div class="reviewer-name">Dipen</div><div class="reviewer-label">Google Review · Device diagnosis</div></div></div>
       </div>
-    </div>
-    <div class="review-card">
-      <div class="stars">★★★★★</div>
-      <p class="review-text">"Friendly and reliable service. Went in for iPhone screen — done within 15 minutes. Got accessories at the best price too. A true doctor for mobiles!"</p>
-      <div class="reviewer">
-        <div class="reviewer-avatar">AP</div>
-        <div>
-          <div class="reviewer-name">Aarav P.</div>
-          <div class="reviewer-label">Westmead · iPhone screen</div>
-        </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Amazing experience. The team was honest, friendly, and explained everything clearly before starting the replacement for my iPhone 13. Done faster than expected and at a fair price."</p>
+        <div class="reviewer"><div class="reviewer-avatar">RS</div><div><div class="reviewer-name">Rishi De Sailor</div><div class="reviewer-label">Google Review · iPhone 13</div></div></div>
       </div>
-    </div>
-    <div class="review-card">
-      <div class="stars">★★★★★</div>
-      <p class="review-text">"Amazing service — Samsung screen and back cover replaced in 30 minutes. I've never encountered a more honest shop. They easily could have charged more but didn't. Will never go anywhere else."</p>
-      <div class="reviewer">
-        <div class="reviewer-avatar">JL</div>
-        <div>
-          <div class="reviewer-name">Jessica L.</div>
-          <div class="reviewer-label">Merrylands · Samsung repair</div>
-        </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"The customer service was exceptional. My daughter's MacBook Air screen was cracked and replaced within hours. They went above and beyond — competitively priced too."</p>
+        <div class="reviewer"><div class="reviewer-avatar">SK</div><div><div class="reviewer-name">Sarah K.</div><div class="reviewer-label">Google Review · MacBook screen</div></div></div>
       </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Best experience I've ever had at a phone shop. Took my MacBook in for a screen — picked it up next day. Very good price too!"</p>
+        <div class="reviewer"><div class="reviewer-avatar">MR</div><div><div class="reviewer-name">Michael R.</div><div class="reviewer-label">Google Review · macbook screen replacement</div></div></div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Friendly and reliable service. Went in for iPhone screen — done within 15 minutes. Got accessories at the best price too. A true doctor for mobiles!"</p>
+        <div class="reviewer"><div class="reviewer-avatar">AP</div><div><div class="reviewer-name">Aarav P.</div><div class="reviewer-label">Google Review · iPhone screen</div></div></div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">"Amazing service — Samsung screen and back cover replaced in 30 minutes. I've never encountered a more honest shop. Will never go anywhere else."</p>
+        <div class="reviewer"><div class="reviewer-avatar">JL</div><div><div class="reviewer-name">Jessica L.</div><div class="reviewer-label">Google Review · samsung parts</div></div></div>
+      </div>
+
     </div>
   </div>
+  <p class="scroll-hint">← Swipe to see more reviews</p>
 </section>
 
 <!-- LOCATION -->
@@ -926,42 +360,31 @@
   <div>
     <p class="section-tag" style="color:#ff6040">Find us</p>
     <h2 class="section-title">Come In Anytime —<br>No Booking Needed</h2>
-    <p class="section-sub">We're in Harris Park, minutes from Parramatta CBD. Walk in and we'll assess your device on the spot.</p>
+    <p class="section-sub">We're in Harris Park, minutes from Parramatta CBD.</p>
     <div class="location-details">
       <div class="location-row">
         <div class="location-icon">📍</div>
-        <div class="location-text">
-          <strong>24 Albion St, Harris Park NSW 2150</strong>
-          <span>3 min from Parramatta Station</span>
-        </div>
+        <div class="location-text"><strong>24 Albion St, Harris Park NSW 2150</strong><span>3 min from Parramatta Station</span></div>
       </div>
       <div class="location-row">
         <div class="location-icon">🕐</div>
-        <div class="location-text">
-          <strong>Monday – Sunday, 9am – 7pm</strong>
-          <span>Open every day of the week</span>
-        </div>
+        <div class="location-text"><strong>Monday – Sunday, 9am – 7pm</strong><span>Open every day of the week</span></div>
       </div>
       <div class="location-row">
         <div class="location-icon">📞</div>
-        <div class="location-text">
-          <strong><a href="tel:0422334577" style="color:#fff;text-decoration:none">0422 334 577</a></strong>
-          <span>Call ahead if you want a time estimate</span>
-        </div>
+        <div class="location-text"><strong><a href="tel:0422334577" style="color:#fff;text-decoration:none">0422 334 577</a></strong><span>Call ahead for a time estimate</span></div>
       </div>
       <div class="location-row">
         <div class="location-icon">🚗</div>
-        <div class="location-text">
-          <strong>Free street parking available</strong>
-          <span>Albion St has metered parking nearby</span>
-        </div>
+        <div class="location-text"><strong>Street parking available</strong><span>Metered parking on Albion St nearby</span></div>
       </div>
     </div>
   </div>
-  <div class="map-placeholder">
-    <span style="font-size:36px">🗺</span>
-    <p style="color:#555;text-align:center;">24 Albion St, Harris Park<br>NSW 2150</p>
-    <a href="https://maps.google.com/?q=24+Albion+St+Harris+Park+NSW+2150" target="_blank">Open in Google Maps</a>
+  <div class="map-embed">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.3!2d151.0!3d-33.82!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12a3b1e1234567%3A0x89db2b15726bae71!2s24%20Albion%20St%2C%20Harris%20Park%20NSW%202150!5e0!3m2!1sen!2sau!4v1234567890"
+      allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
   </div>
 </section>
 
@@ -971,44 +394,20 @@
   <h2 class="section-title">Quick Answers</h2>
   <p class="section-sub">The questions we get asked most often at the counter.</p>
   <div class="faq-grid">
-    <div class="faq-item">
-      <h4>How long does a screen replacement take?</h4>
-      <p>Most iPhone and Samsung screen replacements are done in 20–30 minutes while you wait. We'll tell you upfront if yours needs longer.</p>
-    </div>
-    <div class="faq-item">
-      <h4>Do I need to book an appointment?</h4>
-      <p>No booking needed. Walk in anytime during business hours and we'll assess your device on the spot at no charge.</p>
-    </div>
-    <div class="faq-item">
-      <h4>What warranty do you offer?</h4>
-      <p>All parts and labour come with a 90-day warranty. If anything fails within that period, we fix it free of charge.</p>
-    </div>
-    <div class="faq-item">
-      <h4>Do you use genuine parts?</h4>
-      <p>We use OEM-grade or equivalent quality parts — the same quality used in manufacturer-authorised centres, at a fraction of the price.</p>
-    </div>
-    <div class="faq-item">
-      <h4>Can you fix water damaged devices?</h4>
-      <p>Yes. Bring it in as soon as possible — the sooner we see it the better the outcome. Many water-damaged devices are fully recovered same day.</p>
-    </div>
-    <div class="faq-item">
-      <h4>Do you buy old or broken phones?</h4>
-      <p>Yes, we buy working and broken devices for cash — same day payment. Walk in with your old phone and walk out with cash.</p>
-    </div>
-    <div class="faq-item">
-      <h4>Which laptop brands do you service?</h4>
-      <p>All major brands — HP, Lenovo, Dell, Acer, ASUS, Toshiba and Apple MacBook Air and Pro. Screen replacement, battery, and charging ports.</p>
-    </div>
-    <div class="faq-item">
-      <h4>Is there parking near the shop?</h4>
-      <p>Yes. There is metered street parking on Albion St and surrounding streets. We're also a short walk from Parramatta Station.</p>
-    </div>
+    <div class="faq-item"><h4>How long does a screen replacement take?</h4><p>Most iPhone and Samsung screen replacements are done in 20–30 minutes while you wait. We'll tell you upfront if yours needs longer.</p></div>
+    <div class="faq-item"><h4>Do I need to book an appointment?</h4><p>No booking needed. Walk in anytime during business hours and we'll assess your device on the spot at no charge.</p></div>
+    <div class="faq-item"><h4>What warranty do you offer?</h4><p>All parts and labour come with a 90-day warranty. If anything fails within that period, we replace it free of charge.</p></div>
+    <div class="faq-item"><h4>Do you use genuine parts?</h4><p>We use OEM-grade or equivalent quality parts — same quality as manufacturer-authorised centres, at a fraction of the price.</p></div>
+    <div class="faq-item"><h4>Can you replace water damaged devices?</h4><p>Yes. Bring it in as soon as possible — the sooner we see it the better the outcome. Many water-damaged devices are fully recovered same day.</p></div>
+    <div class="faq-item"><h4>Do you buy old or broken phones?</h4><p>Yes, we buy working and broken devices for cash — same day payment. Walk in with your old phone and walk out with cash.</p></div>
+    <div class="faq-item"><h4>Which laptop brands do you service?</h4><p>All major brands — HP, Lenovo, Dell, Acer, ASUS, Toshiba and Apple MacBook Air and Pro.</p></div>
+    <div class="faq-item"><h4>Is there parking near the shop?</h4><p>Yes. Metered street parking on Albion St and surrounding streets. Short walk from Parramatta Station.</p></div>
   </div>
 </section>
 
 <!-- CTA -->
 <section class="cta-section">
-  <h2>Your Device Fixed Today.</h2>
+  <h2>Your Device Sorted Today.</h2>
   <p>Walk in — no appointment needed. Most jobs done same day.</p>
   <div class="cta-buttons">
     <a href="tel:0422334577" class="btn-white">📞 Call 0422 334 577</a>
@@ -1035,10 +434,17 @@
   // Fade in on scroll
   const els = document.querySelectorAll('.fade-in');
   const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-  }, { threshold: 0.12 });
+    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
   els.forEach(el => obs.observe(el));
-</script>
 
+  // Drag to scroll reviews
+  const track = document.getElementById('reviewTrack');
+  let isDown = false, startX, scrollLeft;
+  track.addEventListener('mousedown', e => { isDown=true; track.style.cursor='grabbing'; startX=e.pageX-track.offsetLeft; scrollLeft=track.scrollLeft; });
+  track.addEventListener('mouseleave', () => { isDown=false; track.style.cursor='grab'; });
+  track.addEventListener('mouseup', () => { isDown=false; track.style.cursor='grab'; });
+  track.addEventListener('mousemove', e => { if(!isDown) return; e.preventDefault(); const x=e.pageX-track.offsetLeft; track.scrollLeft=scrollLeft-(x-startX)*1.5; });
+</script>
 </body>
 </html>
